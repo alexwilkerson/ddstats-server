@@ -76,8 +76,8 @@ func (s *StateModel) InsertGRPC(state *models.State) error {
 		state.TotalGems,
 		state.LevelGems,
 		state.GemsDespawned,
+		state.GemsEaten,
 		state.DaggersEaten,
-		state.DaggersFired,
 		pq.Array(state.PerEnemyAliveCount),
 		pq.Array(state.PerEnemyKillCount),
 	)
